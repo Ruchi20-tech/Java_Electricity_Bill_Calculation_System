@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 /**
- * Step 1: Define Consumer Class
+ * Step 1: Defining Consumer Class
  * This class stores data related to the consumer.
  * Uses Encapsulation by making fields private.
  */
@@ -32,7 +32,7 @@ class Consumer {
 }
 
 /**
- * Step 2: Define TariffCalculator Class
+ * Step 2: Defining  TariffCalculator Class
  * This class handles the business logic for billing.
  */
 class TariffCalculator {
